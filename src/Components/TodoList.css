@@ -1,0 +1,129 @@
+/* TodoList.css */
+
+/* Main container */
+.todo-container {
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 25px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  font-family: "Inter", sans-serif;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  font-size: 26px;
+  color: #1f2937; /* Slate gray */
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+/* Heading input container */
+.input-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Inputs */
+.heading-input,
+.list-input {
+  width: 100%;
+  max-width: 350px;
+  padding: 10px 12px;
+  font-size: 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.heading-input:focus,
+.list-input:focus {
+  border-color: #64748b;
+}
+
+/* Add buttons */
+.add-list-button {
+  background-color: #3b82f6; /* Clean blue */
+  color: #fff;
+  border: none;
+  padding: 8px 18px;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.add-list-button:hover {
+  background-color: #2563eb;
+}
+
+/* Todo cards layout */
+.todo_main {
+  margin-top: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+}
+
+/* Todo card */
+.todo-card {
+  width: 290px;
+  background: #f8fafc; /* Soft white-blue */
+  padding: 18px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Heading inside card */
+.heading_todo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.heading_todo h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+/* Delete button */
+.delete-button-heading {
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.delete-button-heading:hover {
+  background-color: #dc2626;
+}
+
+/* List display */
+.todo_inside_list {
+  font-size: 15px;
+  padding: 6px 0;
+  border-bottom: 1px solid #e5e7eb;
+  color: #334155;
+}
+
+/* Add list inside card */
+.add_list {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
